@@ -1,0 +1,642 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root {
+    --ink:#22243a;
+    --muted:#85889b;
+    --purple:#6758e9;
+    --lav:#f0edff;
+    --line:#ececf3;
+    --bg:#f7f7fb;
+    --white:#fff;
+    --green:#21a67a;
+    --shadow:0 12px 35px #25234b0a
+}
+
+* {
+    box-sizing:border-box
+}
+
+body {
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font:14px 'DM Sans',sans-serif
+}
+
+button,input,textarea,select {
+    font:inherit
+}
+
+button {
+    cursor:pointer
+}
+
+.wrap {
+    max-width:1120px;
+    margin:auto;
+    padding:0 24px
+}
+
+.top {
+    height:72px;
+    background:#ffffffdf;
+    border-bottom:1px solid var(--line);
+    backdrop-filter:blur(10px);
+    display:flex;
+    align-items:center
+}
+
+.topin {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    width:100%
+}
+
+.brand {
+    font:800 19px Manrope,sans-serif;
+    letter-spacing:-.6px;
+    color:var(--ink);
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    gap:9px
+}
+
+.brandicon {
+    display:grid;
+    place-items:center;
+    width:32px;
+    height:32px;
+    background:var(--purple);
+    color:#fff;
+    border-radius:11px
+}
+
+.navhome {
+    color:#74788d;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:700
+}
+
+.navhome:hover {
+    color:var(--purple)
+}
+
+.hero {
+    padding:46px 0 28px
+}
+
+.eyebrow {
+    font-size:10px;
+    font-weight:800;
+    letter-spacing:1.2px;
+    color:var(--purple)
+}
+
+h1,h2,h3,p {
+    margin-top:0
+}
+
+h1 {
+    font:800 clamp(28px,4vw,40px) Manrope,sans-serif;
+    letter-spacing:-1.4px;
+    margin:9px 0
+}
+
+.hero p,.muted {
+    color:var(--muted);
+    line-height:1.65
+}
+
+.hero p {
+    margin:0;
+    max-width:650px
+}
+
+.content {
+    padding-bottom:56px
+}
+
+.panel,.event-card,.metric {
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:21px;
+    box-shadow:var(--shadow)
+}
+
+h2 {
+    font:750 18px Manrope,sans-serif;
+    letter-spacing:-.4px;
+    margin-bottom:8px
+}
+
+.section-title {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+    margin:27px 0 14px
+}
+
+.section-title h2 {
+    margin:5px 0 0
+}
+
+.cards {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(245px,1fr));
+    gap:14px
+}
+
+.event-card {
+    padding:17px;
+    transition:.2s
+}
+
+.event-card:hover {
+    transform:translateY(-2px);
+    border-color:#d7d1ff
+}
+
+.event-top {
+    display:flex;
+    justify-content:space-between;
+    align-items:center
+}
+
+.emoji {
+    font-size:24px;
+    width:43px;
+    height:43px;
+    display:grid;
+    place-items:center;
+    background:var(--lav);
+    border-radius:13px
+}
+
+.badge {
+    display:inline-flex;
+    border-radius:20px;
+    padding:6px 10px;
+    background:var(--lav);
+    color:var(--purple);
+    font-size:10px;
+    font-weight:800
+}
+
+.event-card h3 {
+    font:700 15px Manrope,sans-serif;
+    margin:13px 0 7px
+}
+
+.event-card p {
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.55;
+    margin-bottom:14px
+}
+
+.meta {
+    font-size:11px;
+    color:#73778c;
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin:11px 0
+}
+
+.button {
+    border:0;
+    border-radius:9px;
+    padding:10px 14px;
+    background:var(--purple);
+    color:#fff;
+    font-weight:700;
+    font-size:12px;
+    box-shadow:0 5px 14px #6657e82b
+}
+
+.button:hover {
+    background:#5546d5;
+    transform:translateY(-1px)
+}
+
+.button.secondary {
+    background:var(--lav);
+    color:var(--purple);
+    box-shadow:none
+}
+
+.search,select,input,textarea {
+    border:1px solid var(--line);
+    border-radius:9px;
+    background:#fff;
+    padding:10px 11px;
+    color:var(--ink);
+    outline:none
+}
+
+input:focus,select:focus,textarea:focus {
+    border-color:#9589f3;
+    box-shadow:0 0 0 3px #6657e814
+}
+
+.filters {
+    display:flex;
+    gap:10px;
+    margin:0 0 16px
+}
+
+.filters input {
+    flex:1;
+    min-width:180px
+}
+
+.filters select {
+    min-width:170px
+}
+
+.empty {
+    color:var(--muted);
+    padding:15px 0;
+    font-size:12px
+}
+
+.intro-grid,.feedback-layout,.request-layout,.bulletin-layout,.organizer-layout {
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    gap:16px
+}
+
+.feature {
+    border-radius:17px;
+    background:linear-gradient(120deg,#5c4fc9,#9379f5);
+    color:white;
+    padding:25px
+}
+
+.feature h2 {
+    font-size:22px;
+    margin-top:15px
+}
+
+.feature p {
+    color:#eeeaff;
+    line-height:1.6
+}
+
+.mini-stats {
+    display:flex;
+    gap:32px;
+    margin-top:27px
+}
+
+.mini-stats b,.mini-stats small {
+    display:block
+}
+
+.mini-stats b {
+    font:800 20px Manrope
+}
+
+.mini-stats small {
+    font-size:10px;
+    color:#e4e0ff;
+    margin-top:3px
+}
+
+.joined-list {
+    display:grid;
+    gap:8px;
+    margin-top:16px
+}
+
+.joined-pill {
+    border-radius:10px;
+    padding:10px;
+    background:#f8f7ff;
+    font-size:12px;
+    font-weight:700;
+    display:flex;
+    justify-content:space-between
+}
+
+.ticket-hero,.volunteer-banner,.kit-hero,.checkin-hero {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:24px;
+    border-radius:17px;
+    background:linear-gradient(115deg,#302c61,#6657e8);
+    color:#fff;
+    margin-bottom:25px
+}
+
+.ticket-hero h2,.volunteer-banner h2,.kit-hero h2,.checkin-hero h2 {
+    font-size:25px;
+    margin:8px 0
+}
+
+.ticket-hero p,.volunteer-banner p,.kit-hero p,.checkin-hero p {
+    color:#e5e1ff;
+    margin:0 0 12px
+}
+
+.ticket-hero .eyebrow,.volunteer-banner .eyebrow,.kit-hero .eyebrow,.checkin-hero .eyebrow {
+    color:#d4ccff
+}
+
+.ticket-art {
+    font-size:88px;
+    color:#ffffff45;
+    padding:0 25px
+}
+
+.passes {
+    margin-top:16px
+}
+
+.passrow,.list-row {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    border-top:1px solid var(--line);
+    padding:13px 0;
+    font-size:12px
+}
+
+.venue-icon {
+    font-size:26px
+}
+
+.venue-cap {
+    font-size:11px;
+    color:var(--muted)
+}
+
+.notice {
+    padding:11px;
+    border-radius:9px;
+    background:#f5f3ff;
+    color:#6559c6;
+    font-size:11px;
+    line-height:1.6;
+    margin-top:12px
+}
+
+.volunteer-banner {
+    background:linear-gradient(110deg,#2d796e,#32ad91)
+}
+
+.big-emoji {
+    font-size:55px;
+    padding:0 20px
+}
+
+.feedback-layout {
+    grid-template-columns:1.1fr .9fr
+}
+
+.feedback-form form,.post-panel form {
+    margin-top:18px
+}
+
+.stars {
+    display:flex;
+    gap:4px;
+    margin:4px 0 14px
+}
+
+.stars button {
+    border:0;
+    background:none;
+    font-size:27px;
+    color:#e6a632;
+    padding:2px
+}
+
+.quote {
+    border-top:1px solid var(--line);
+    padding:15px 0;
+    color:#585d73;
+    line-height:1.6;
+    font-size:12px
+}
+
+.quote small {
+    display:block;
+    color:var(--muted);
+    margin-top:6px
+}
+
+.metrics {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:13px;
+    margin-bottom:16px
+}
+
+.metric small,.metric b,.metric span {
+    display:block
+}
+
+.metric small {
+    font-size:9px;
+    font-weight:800;
+    letter-spacing:.8px;
+    color:var(--muted)
+}
+
+.metric b {
+    font:800 26px Manrope;
+    margin:10px 0 4px
+}
+
+.metric span {
+    font-size:10px;
+    color:var(--green)
+}
+
+form label {
+    display:block;
+    font-weight:700;
+    font-size:11px;
+    color:#6d7084;
+    margin-bottom:13px
+}
+
+form label input,form label select,form label textarea {
+    display:block;
+    width:100%;
+    margin-top:6px
+}
+
+textarea {
+    min-height:95px;
+    resize:vertical
+}
+
+.form-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:0 13px
+}
+
+.checkin-hero {
+    background:linear-gradient(110deg,#3940a5,#6e78ed)
+}
+
+.checkin-icon {
+    width:59px;
+    height:59px;
+    border-radius:18px;
+    background:#ffffff25;
+    display:grid;
+    place-items:center;
+    font-size:34px
+}
+
+.checkin-count {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:15px 0
+}
+
+.checkin-count b {
+    font:800 25px Manrope;
+    color:var(--purple)
+}
+
+.checkin-count span {
+    color:var(--muted);
+    font-size:11px
+}
+
+.checkin-count .badge {
+    margin-left:auto;
+    color:var(--purple)
+}
+
+.announcement-list {
+    display:grid;
+    gap:12px
+}
+
+.announcement {
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:13px;
+    padding:17px
+}
+
+.announcement h3 {
+    font:700 15px Manrope;
+    margin:10px 0 6px
+}
+
+.announcement p {
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.6;
+    margin-bottom:9px
+}
+
+.announcement small {
+    color:#a0a2af;
+    font-size:10px
+}
+
+.post-panel {
+    height:max-content
+}
+
+.toast {
+    position:fixed;
+    bottom:22px;
+    right:22px;
+    background:#25263b;
+    color:white;
+    padding:13px 17px;
+    border-radius:11px;
+    box-shadow:0 12px 25px #18182f33;
+    z-index:5
+}
+
+.foot {
+    padding:18px 0 28px;
+    color:#a0a2af;
+    font-size:10px;
+    text-align:center
+}
+
+@media(max-width:720px) {
+    .wrap {
+        padding:0 16px
+    }
+
+    .hero {
+        padding:32px 0 22px
+    }
+
+    .filters,.section-title {
+        align-items:stretch;
+        flex-wrap:wrap
+    }
+
+    .filters {
+        flex-direction:column
+    }
+
+    .filters select,.filters input {
+        width:100%
+    }
+
+    .intro-grid,.feedback-layout,.request-layout,.bulletin-layout,.organizer-layout {
+        grid-template-columns:1fr
+    }
+
+    .metrics {
+        grid-template-columns:1fr
+    }
+
+    .metric {
+        padding:15px
+    }
+
+    .ticket-hero,.volunteer-banner,.kit-hero,.checkin-hero {
+        padding:19px
+    }
+
+    .ticket-art {
+        font-size:55px;
+        padding:0
+    }
+
+    .form-grid {
+        grid-template-columns:1fr
+    }
+
+    .mini-stats {
+        gap:18px
+    }
+
+    .checkin-count .badge {
+        display:none
+    }
+
+}
+
+:root {
+    --purple:#BB4B88;
+    --lav:#FBEAF4
+}
+
+.feature,.ticket-hero,.volunteer-banner,.kit-hero,.checkin-hero {
+    background:linear-gradient(115deg,#702954,#BB4B88)
+}
+

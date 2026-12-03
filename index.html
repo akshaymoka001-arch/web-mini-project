@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="theme-color" content="#f7f7fb">
+        <title>
+            Campus Bulletin · College Event Project
+        </title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body data-kind="announcements">
+        <header class="top">
+            <div class="wrap topin">
+                <a class="brand" href="index.html">
+                    <span class="brandicon">
+                        ◉
+                    </span>
+                    Campus Bulletin
+                </a>
+                <a class="navhome" href="index.html">
+                    ↻ Refresh project
+                </a>
+            </div>
+        </header>
+        <main class="wrap">
+            <section class="hero">
+                <span class="eyebrow">
+                    A NOTE FROM YOUR CAMPUS
+                </span>
+                <h1>
+                    Event Announcements
+                </h1>
+                <p>
+                    Share timely event reminders, club updates and helpful campus news.
+                </p>
+            </section>
+            <div class="content">
+                <section class="bulletin-layout">
+                    <article>
+                        <div class="section-title">
+                            <div>
+                                <span class="eyebrow">
+                                    FRESH FROM CAMPUS
+                                </span>
+                                <h2>
+                                    Latest announcements
+                                </h2>
+                            </div>
+                            <select data-announce-filter>
+                                <option>
+                                    All updates
+                                </option>
+                                <option>
+                                    Reminders
+                                </option>
+                                <option>
+                                    Club news
+                                </option>
+                                <option>
+                                    Campus info
+                                </option>
+                            </select>
+                        </div>
+                        <div class="announcement-list" data-announcements>
+                        </div>
+                    </article>
+                    <aside class="panel post-panel">
+                        <span class="eyebrow">
+                            PASS IT ON
+                        </span>
+                        <h2>
+                            Write an update
+                        </h2>
+                        <p class="muted">
+                            Keep it clear, friendly and useful.
+                        </p>
+                        <form data-form="announce">
+                            <label>
+                                Announcement title
+                                <input name="title" required placeholder="e.g. Bring your student ID">
+                            </label>
+                            <label>
+                                Category
+                                <select name="category">
+                                    <option>
+                                        Reminder
+                                    </option>
+                                    <option>
+                                        Club news
+                                    </option>
+                                    <option>
+                                        Campus info
+                                    </option>
+                                </select>
+                            </label>
+                            <label>
+                                Message
+                                <textarea name="message" required placeholder="What should students know?">
+                                </textarea>
+                            </label>
+                            <button class="button">
+                                Post announcement →
+                            </button>
+                        </form>
+                    </aside>
+                </section>
+            </div>
+        </main>
+        <footer class="wrap foot">
+            College Event Management · Student mini project · Demo data
+        </footer>
+        <script src="app.js">
+        </script>
+    </body>
+</html>
